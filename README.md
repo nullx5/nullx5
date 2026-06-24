@@ -1,7 +1,7 @@
 ## Hi there 👋
 ![https://i.imgur.com/wxbhfgb.gif](https://i.imgur.com/wxbhfgb.gif)
 ## 🌐 Socials:
-[![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/9242513) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@bl3ssedc0de) 
+[![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/9242513) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@bl3ssedc0de) [![Mi Blog](https://img.shields.io/badge/Mi_Blog-%23007ACC.svg?logo=github&logoColor=white)](https://nullx5.github.io/)
 
 # 💻 Tech Stack:
 <a href="https://www.linux.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/linux-original.svg" alt="Linux" height="50" /></a> 
