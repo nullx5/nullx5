@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" preserveAspectRatio="xMinYMin meet">
+  <style>
+    .bg { fill: #050505; }
+    .header { fill: #1e1e1e; }
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 13px;
+      fill: #9a9a9a;
+      text-anchor: start;
+    }
+    .text {
+      font-family: "Courier New", Courier, monospace, "Fira Code";
+      font-size: 15px;
+      text-anchor: start;
+      white-space: pre;
+    }
+    .green { fill: #22c55e; }
+    .white { fill: #f3f4f6; }
+    .pink { fill: #d946ef; }
+
+    /* Cursor parpadeante */
+    .cursor {
+      fill: #22c55e;
+      animation: blink 0.8s step-end infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    /* Escena 1: Conexión (0s - 4.5s) */
+    .scene1 {
+      animation: showScene1 14s infinite;
+    }
+    @keyframes showScene1 {
+      0%, 30% { opacity: 1; }
+      32%, 100% { opacity: 0; }
+    }
+
+    /* Escena 2: Terminal principal (4.5s - 14s) */
+    .scene2 {
+      animation: showScene2 14s infinite;
+    }
+    @keyframes showScene2 {
+      0%, 32% { opacity: 0; }
+      33%, 98% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+
+    /* Escritura letra por letra (animando width del rectángulo de clip) */
+    .anim-connect { animation: wConnect 14s steps(48, end) infinite; }
+    @keyframes wConnect {
+      0%, 1% { width: 0px; }
+      15%, 30% { width: 520px; }
+      31%, 100% { width: 0px; }
+    }
+
+    .anim-whoami { animation: wWhoami 14s steps(6, end) infinite; }
+    @keyframes wWhoami {
+      0%, 34% { width: 0px; }
+      40%, 98% { width: 90px; }
+      99%, 100% { width: 0px; }
+    }
+
+    .anim-cat { animation: wCat 14s steps(13, end) infinite; }
+    @keyframes wCat {
+      0%, 47% { width: 0px; }
+      55%, 98% { width: 170px; }
+      99%, 100% { width: 0px; }
+    }
+
+    .anim-ls { animation: wLs 14s steps(11, end) infinite; }
+    @keyframes wLs {
+      0%, 62% { width: 0px; }
+      70%, 98% { width: 150px; }
+      99%, 100% { width: 0px; }
+    }
+
+    /* Aparición de líneas y salidas */
+    .s-whoami-cmd { animation: step1 14s infinite; }
+    @keyframes step1 { 0%, 33% { opacity: 0; } 34%, 98% { opacity: 1; } 100% { opacity: 0; } }
+
+    .s-whoami-out { animation: step2 14s infinite; }
+    @keyframes step2 { 0%, 42% { opacity: 0; } 43%, 98% { opacity: 1; } 100% { opacity: 0; } }
+
+    .s-cat-cmd { animation: step3 14s infinite; }
+    @keyframes step3 { 0%, 46% { opacity: 0; } 47%, 98% { opacity: 1; } 100% { opacity: 0; } }
+
+    .s-cat-out { animation: step4 14s infinite; }
+    @keyframes step4 { 0%, 56% { opacity: 0; } 57%, 98% { opacity: 1; } 100% { opacity: 0; } }
+
+    .s-ls-cmd { animation: step5 14s infinite; }
+    @keyframes step5 { 0%, 61% { opacity: 0; } 62%, 98% { opacity: 1; } 100% { opacity: 0; } }
+
+    .s-ls-out { animation: step6 14s infinite; }
+    @keyframes step6 { 0%, 72% { opacity: 0; } 73%, 98% { opacity: 1; } 100% { opacity: 0; } }
+  </style>
+
+  <defs>
+    <clipPath id="term-clip">
+      <rect x="0" y="34" width="800" height="386" />
+    </clipPath>
+
+    <clipPath id="clip-connect">
+      <rect x="16" y="45" height="30" class="anim-connect" />
+    </clipPath>
+    <clipPath id="clip-whoami">
+      <rect x="242" y="45" height="30" class="anim-whoami" />
+    </clipPath>
+    <clipPath id="clip-cat">
+      <rect x="242" y="96" height="30" class="anim-cat" />
+    </clipPath>
+    <clipPath id="clip-ls">
+      <rect x="242" y="168" height="30" class="anim-ls" />
+    </clipPath>
+  </defs>
+
+  
+  <rect class="bg" width="800" height="420" rx="10" />
+
+  
+  <path class="header" d="M 10,0 H 790 A 10,10 0 0 1 800,10 V 34 H 0 V 10 A 10,10 0 0 1 10,0 Z" />
+  <circle cx="22" cy="17" r="6" fill="#ff5f56" />
+  <circle cx="42" cy="17" r="6" fill="#ffbd2e" />
+  <circle cx="62" cy="17" r="6" fill="#27c93f" />
+  <text x="86" y="21" class="title">bl3ssedc0de — bash — 80x24</text>
+
+  
+  <g clip-path="url(#term-clip)">
+    
+    <g class="scene1">
+      <text x="16" y="65" class="text green" clip-path="url(#clip-connect)">Establishing secure connection to Bl3ssedc0de System</text>
+      <rect x="494" y="51" width="9" height="17" class="cursor" />
+    </g>
+
+    
+    <g class="scene2">
+      
+      <g class="s-whoami-cmd">
+        <text x="16" y="65" class="text green">bl3ssedc0de@machine:~$</text>
+        <text x="242" y="65" class="text white" clip-path="url(#clip-whoami)">whoami</text>
+      </g>
+      <g class="s-whoami-out">
+        <text x="16" y="88" class="text green">bl3ssedc0de</text>
+      </g>
+
+      
+      <g class="s-cat-cmd">
+        <text x="16" y="116" class="text green">bl3ssedc0de@machine:~$</text>
+        <text x="242" y="116" class="text white" clip-path="url(#clip-cat)">cat about.txt</text>
+      </g>
+      <g class="s-cat-out">
+        <text x="16" y="139" class="text green">Tecnólogo en Redes de la UNAD, administrador de sistemas GNU/Linux</text>
+        <text x="16" y="160" class="text green">y entusiasta desarrollador enfocado en Python, MariaDB y automatización de procesos.</text>
+      </g>
+
+      
+      <g class="s-ls-cmd">
+        <text x="16" y="188" class="text green">bl3ssedc0de@machine:~$</text>
+        <text x="242" y="188" class="text white" clip-path="url(#clip-ls)">ls --skills</text>
+      </g>
+      <g class="s-ls-out">
+        <text x="16" y="211" class="text pink">• Redes TCP/IP</text>
+        <text x="16" y="231" class="text pink">• GNU/Linux</text>
+        <text x="16" y="251" class="text pink">• Vagrant</text>
+        <text x="16" y="271" class="text pink">• Docker</text>
+        <text x="16" y="291" class="text pink">• Ansible</text>
+        <text x="16" y="311" class="text pink">• Git</text>
+        <text x="16" y="331" class="text pink">• GitHub Actions</text>
+        <text x="16" y="351" class="text pink">• Python</text>
+        <text x="16" y="371" class="text pink">• MariaDB</text>
+        <text x="16" y="391" class="text pink">• Javascript</text>
+      </g>
+    </g>
+  </g>
+</svg>

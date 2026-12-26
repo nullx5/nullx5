@@ -1,5 +1,17 @@
-## Hi there 👋
-![https://i.imgur.com/wxbhfgb.gif](https://i.imgur.com/wxbhfgb.gif)
+## Hello, world! 👋
+
+<img src="assets/divider.svg" alt="" width="100%" /> 
+
+<p align="center">
+  <img src="assets/terminal.svg" alt="bl3ssedc0de" />
+</p>
+
+<p align="center">
+  <img src="https://i.imgur.com/wxbhfgb.gif" alt="bl3ssedc0de" />
+</p>
+
+<img src="assets/divider.svg" alt="" width="100%" /> 
+
 ## 🌐 Socials:
 [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/9242513) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@bl3ssedc0de) [![Mi Blog](https://img.shields.io/badge/Mi_Blog-%23007ACC.svg?logo=github&logoColor=white)](https://nullx5.github.io/)
 
